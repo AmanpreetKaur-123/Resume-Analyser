@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+db.sqlite3-journal
+Desktop.ini
+
+# Logging
+*.log
+hirix.log
+
+# Project Specific Directories
+uploads/
+temp_uploads/
+Resumes PDF/
+
+# Large Datasets (Avoid git push limits)
+postings.csv
+
+# Outputs & Test Results
+screening_results.json
+test_nltk_out.txt
+.pytest_cache/
+
+# Model Files (large binaries)
+models/*.pkl
+models/ensemble_models.pkl
+
+# Streamlit config / secrets
+.streamlit/secrets.toml

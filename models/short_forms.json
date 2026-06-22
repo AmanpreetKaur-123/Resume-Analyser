@@ -1,0 +1,66 @@
+{
+  "IT": {
+    "js": "javascript",
+    "py": "python",
+    "node": "nodejs",
+    "reactjs": "react",
+    "angularjs": "angular",
+    "vuejs": "vue",
+    "ml": "machine learning",
+    "ai": "artificial intelligence",
+    "nlp": "natural language processing",
+    "aws": "amazon web services",
+    "gcp": "google cloud platform",
+    "db": "database",
+    "api": "application programming interface",
+    "ui": "user interface",
+    "ux": "user experience",
+    "rest": "rest api",
+    "ds": "data science",
+    "cv": "computer vision",
+    "dbms": "database management system",
+    "sql": "structured query language",
+    "k8s": "kubernetes",
+    "qa": "quality assurance",
+    "oop": "object oriented programming"
+  },
+  "HR": {
+    "hr": "human resources",
+    "ta": "talent acquisition",
+    "hris": "human resources information system",
+    "pr": "public relations",
+    "er": "employee relations",
+    "shrm": "society for human resource management"
+  },
+  "Accountancy": {
+    "cpa": "certified public accountant",
+    "acca": "association of chartered certified accountants",
+    "pnl": "profit and loss",
+    "gaap": "generally accepted accounting principles",
+    "roi": "return on investment",
+    "cfa": "chartered financial analyst",
+    "erp": "enterprise resource planning"
+  },
+  "Advocates": {
+    "llb": "bachelor of laws",
+    "llm": "master of laws",
+    "ip": "intellectual property",
+    "nda": "non-disclosure agreement",
+    "lit": "litigation"
+  },
+  "General": {
+    "exp": "experience",
+    "yrs": "years",
+    "yr": "year",
+    "mo": "months",
+    "mgr": "manager",
+    "dev": "developer",
+    "eng": "engineer",
+    "sr": "senior",
+    "jr": "junior",
+    "mgmt": "management",
+    "dept": "department",
+    "b2b": "business to business",
+    "b2c": "business to consumer"
+  }
+}
